@@ -1,0 +1,4 @@
+# Upstream installs build tools without pinned versions; the fork keeps its Dockerfiles as close to upstream as possible.
+ignored:
+  - DL3016
+  - DL3018
